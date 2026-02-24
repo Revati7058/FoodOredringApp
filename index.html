@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crave | Delicious Food Delivered</title>
+    <meta name="description"
+        content="Order your favorite meals from the best restaurants. Burgers, pizza, sushi, Indian, Chinese and more delivered to your doorstep.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Ionicons for Icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">Crave<span>.</span></a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active-link">Home</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#menu" class="nav__link">Menu</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">About</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+
+                <!-- Close Button (Mobile) -->
+                <div class="nav__close" id="nav-close">
+                    <ion-icon name="close-outline"></ion-icon>
+                </div>
+            </div>
+
+            <div class="nav__actions">
+                <!-- Search -->
+                <div class="nav__search" id="search-btn">
+                    <ion-icon name="search-outline"></ion-icon>
+                </div>
+
+                <!-- Cart -->
+                <div class="nav__cart" id="cart-btn">
+                    <ion-icon name="cart-outline"></ion-icon>
+                    <span class="cart__count" id="cart-count">0</span>
+                </div>
+
+                <!-- Orders -->
+                <div class="nav__orders" id="orders-btn" title="My Orders">
+                    <ion-icon name="receipt-outline"></ion-icon>
+                </div>
+
+                <!-- User/Login -->
+                <div class="nav__user" id="user-btn">
+                    <ion-icon name="person-outline"></ion-icon>
+                    <span class="user__name" id="user-name"></span>
+                </div>
+
+                <!-- Toggle Button (Mobile) -->
+                <div class="nav__toggle" id="nav-toggle">
+                    <ion-icon name="grid-outline"></ion-icon>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Search Overlay -->
+    <div class="search" id="search-content">
+        <form action="" class="search__form">
+            <ion-icon name="search-outline" class="search__icon"></ion-icon>
+            <input type="search" placeholder="What are you craving?" class="search__input" id="search-input">
+        </form>
+        <span class="search__close" id="search-close">
+            <ion-icon name="close-outline"></ion-icon>
+        </span>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="hero__container container">
+                <div class="hero__data">
+                    <span class="hero__subtitle">🔥 #1 Food Delivery App</span>
+                    <h1 class="hero__title">
+                        It's not just Food, <br> It's an <span class="hero__title-highlight">Experience.</span>
+                    </h1>
+                    <p class="hero__description">
+                        Order your favorite meals from the best restaurants in town and get them delivered hot & fresh
+                        to your doorstep in minutes.
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="#menu" class="button">🍽️ Order Now</a>
+                        <a href="#about" class="hero__btn-outline"><ion-icon name="play-circle-outline"></ion-icon> How
+                            it Works</a>
+                    </div>
+                    <div class="hero__stats">
+                        <div class="hero__stat">
+                            <span class="hero__stat-number">1000+</span>
+                            <span class="hero__stat-label">Dishes</span>
+                        </div>
+                        <div class="hero__stat">
+                            <span class="hero__stat-number">30min</span>
+                            <span class="hero__stat-label">Delivery</span>
+                        </div>
+                        <div class="hero__stat">
+                            <span class="hero__stat-number">4.8★</span>
+                            <span class="hero__stat-label">Rating</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero__images">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1760&auto=format&fit=crop"
+                        alt="Delicious food platter" class="hero__img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="category section">
+            <div class="category__container container">
+                <h2 class="section__title">Categories</h2>
+                <div class="category__list" id="category-list">
+                    <button class="category__btn active" data-category="all">
+                        <ion-icon name="apps-outline"></ion-icon> All
+                    </button>
+                    <button class="category__btn" data-category="burger">
+                        <ion-icon name="fast-food-outline"></ion-icon> Burgers
+                    </button>
+                    <button class="category__btn" data-category="pizza">
+                        <ion-icon name="pizza-outline"></ion-icon> Pizza
+                    </button>
+                    <button class="category__btn" data-category="sushi">
+                        <ion-icon name="fish-outline"></ion-icon> Sushi
+                    </button>
+                    <button class="category__btn" data-category="indian">
+                        <ion-icon name="flame-outline"></ion-icon> Indian
+                    </button>
+                    <button class="category__btn" data-category="chinese">
+                        <ion-icon name="restaurant-outline"></ion-icon> Chinese
+                    </button>
+                    <button class="category__btn" data-category="drinks">
+                        <ion-icon name="cafe-outline"></ion-icon> Drinks
+                    </button>
+                    <button class="category__btn" data-category="salad">
+                        <ion-icon name="leaf-outline"></ion-icon> Salads
+                    </button>
+                    <button class="category__btn" data-category="dessert">
+                        <ion-icon name="ice-cream-outline"></ion-icon> Dessert
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="menu section" id="menu">
+            <div class="menu__container container">
+                <div class="menu__header">
+                    <h2 class="section__title">Popular Menu</h2>
+                    <div class="menu__sort">
+                        <select id="price-sort">
+                            <option value="default">Sort by</option>
+                            <option value="low-high">Price: Low to High</option>
+                            <option value="high-low">Price: High to Low</option>
+                            <option value="rating">Top Rated</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="menu__content grid" id="menu-grid">
+                    <!-- Food Items injected by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="about__container container">
+                <div class="about__data">
+                    <h2 class="section__title">Why Choose <span class="highlight">Crave</span>?</h2>
+                    <p class="about__description">
+                        We partner with the finest restaurants to bring you a curated selection of dishes made with
+                        fresh ingredients and delivered hot to your door.
+                    </p>
+                </div>
+                <div class="about__features">
+                    <div class="feature__card">
+                        <div class="feature__icon">
+                            <ion-icon name="timer-outline"></ion-icon>
+                        </div>
+                        <h3 class="feature__title">Fast Delivery</h3>
+                        <p class="feature__desc">30 minutes or less, guaranteed fresh and hot.</p>
+                    </div>
+                    <div class="feature__card">
+                        <div class="feature__icon">
+                            <ion-icon name="shield-checkmark-outline"></ion-icon>
+                        </div>
+                        <h3 class="feature__title">Quality Food</h3>
+                        <p class="feature__desc">Only the best restaurants make it on our platform.</p>
+                    </div>
+                    <div class="feature__card">
+                        <div class="feature__icon">
+                            <ion-icon name="card-outline"></ion-icon>
+                        </div>
+                        <h3 class="feature__title">Easy Payment</h3>
+                        <p class="feature__desc">Secure checkout with multiple payment options.</p>
+                    </div>
+                    <div class="feature__card">
+                        <div class="feature__icon">
+                            <ion-icon name="headset-outline"></ion-icon>
+                        </div>
+                        <h3 class="feature__title">24/7 Support</h3>
+                        <p class="feature__desc">Our team is always ready to help you out.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="contact__container container">
+                <h2 class="section__title">Get In Touch</h2>
+                <div class="contact__wrapper">
+                    <div class="contact__info">
+                        <div class="contact__card">
+                            <ion-icon name="location-outline" class="contact__icon"></ion-icon>
+                            <h3>Address</h3>
+                            <p>123 Food Street, Mumbai, India</p>
+                        </div>
+                        <div class="contact__card">
+                            <ion-icon name="call-outline" class="contact__icon"></ion-icon>
+                            <h3>Phone</h3>
+                            <p>+91 98765 43210</p>
+                        </div>
+                        <div class="contact__card">
+                            <ion-icon name="mail-outline" class="contact__icon"></ion-icon>
+                            <h3>Email</h3>
+                            <p>hello@crave.com</p>
+                        </div>
+                    </div>
+                    <form class="contact__form" id="contact-form">
+                        <div class="contact__input-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="contact__input-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="contact__input-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="button">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Cart Sidebar -->
+    <div class="cart" id="cart-sidebar">
+        <div class="cart__header">
+            <h2 class="cart__title">Your Cart</h2>
+            <div class="cart__close" id="cart-close">
+                <ion-icon name="close-outline"></ion-icon>
+            </div>
+        </div>
+
+        <div class="cart__content" id="cart-items">
+            <div class="cart__empty-msg">Your cart is empty.</div>
+        </div>
+
+        <div class="cart__footer">
+            <div class="cart__summary">
+                <div class="cart__summary-row">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal">₹0.00</span>
+                </div>
+                <div class="cart__summary-row">
+                    <span>Delivery Fee</span>
+                    <span id="cart-delivery">₹0.00</span>
+                </div>
+                <div class="cart__summary-row">
+                    <span>Tax (5%)</span>
+                    <span id="cart-tax">₹0.00</span>
+                </div>
+                <div class="cart__summary-row cart__total">
+                    <span>Total</span>
+                    <span id="cart-total">₹0.00</span>
+                </div>
+            </div>
+            <button class="button cart__checkout" id="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Orders Sidebar -->
+    <div class="orders-sidebar" id="orders-sidebar">
+        <div class="orders__header">
+            <h2 class="orders__title">My Orders</h2>
+            <div class="orders__close" id="orders-close">
+                <ion-icon name="close-outline"></ion-icon>
+            </div>
+        </div>
+        <div class="orders__content" id="orders-list">
+            <div class="orders__empty">No orders yet. Start ordering!</div>
+        </div>
+    </div>
+
+    <!-- Login/Register Modal -->
+    <div class="modal" id="auth-modal">
+        <div class="modal__content auth-modal__content">
+            <span class="modal__close" id="auth-close">
+                <ion-icon name="close-outline"></ion-icon>
+            </span>
+
+            <div class="auth__tabs">
+                <button class="auth__tab active" id="login-tab">Login</button>
+                <button class="auth__tab" id="register-tab">Register</button>
+            </div>
+
+            <!-- Login Form -->
+            <form class="auth__form active" id="login-form">
+                <h3 class="auth__title">Welcome Back</h3>
+                <div class="auth__input-group">
+                    <label>Email</label>
+                    <input type="email" required id="login-email">
+                </div>
+                <div class="auth__input-group">
+                    <label>Password</label>
+                    <input type="password" required id="login-password">
+                </div>
+                <button type="submit" class="button auth__btn">Login</button>
+                <p class="auth__error" id="login-error"></p>
+            </form>
+
+            <!-- Register Form -->
+            <form class="auth__form" id="register-form">
+                <h3 class="auth__title">Create Account</h3>
+                <div class="auth__input-group">
+                    <label>Name</label>
+                    <input type="text" required id="reg-name">
+                </div>
+                <div class="auth__input-group">
+                    <label>Email</label>
+                    <input type="email" required id="reg-email">
+                </div>
+                <div class="auth__input-group">
+                    <label>Password</label>
+                    <input type="password" required id="reg-password">
+                </div>
+                <button type="submit" class="button auth__btn">Register</button>
+                <p class="auth__error" id="reg-error"></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Product Customization Modal -->
+    <div class="modal" id="product-modal">
+        <div class="modal__content product-modal__content">
+            <span class="modal__close" id="product-close">
+                <ion-icon name="close-outline"></ion-icon>
+            </span>
+
+            <div class="product-modal__wrapper" id="product-modal-body">
+                <!-- Injected dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal" id="checkout-modal">
+        <div class="modal__content checkout-modal__content">
+            <span class="modal__close" id="checkout-close">
+                <ion-icon name="close-outline"></ion-icon>
+            </span>
+
+            <h2 class="checkout__title">Checkout</h2>
+
+            <form class="checkout__form" id="checkout-form">
+                <div class="checkout__section">
+                    <h3><ion-icon name="location-outline"></ion-icon> Delivery Address</h3>
+                    <div class="auth__input-group">
+                        <label>Full Name</label>
+                        <input type="text" required id="checkout-name">
+                    </div>
+                    <div class="auth__input-group">
+                        <label>Phone Number</label>
+                        <input type="tel" required id="checkout-phone" placeholder="+91 XXXXX XXXXX">
+                    </div>
+                    <div class="auth__input-group">
+                        <label>Address</label>
+                        <textarea id="checkout-address" rows="2" required
+                            placeholder="House No, Street, Landmark"></textarea>
+                    </div>
+                    <div class="auth__input-group">
+                        <label>PIN Code</label>
+                        <input type="text" required id="checkout-pin" placeholder="400001">
+                    </div>
+                </div>
+
+                <div class="checkout__section">
+                    <h3><ion-icon name="card-outline"></ion-icon> Payment Method</h3>
+                    <div class="payment__options">
+                        <label class="payment__option">
+                            <input type="radio" name="payment" value="cod" checked>
+                            <span class="payment__label">
+                                <ion-icon name="cash-outline"></ion-icon> Cash on Delivery
+                            </span>
+                        </label>
+                        <label class="payment__option">
+                            <input type="radio" name="payment" value="upi">
+                            <span class="payment__label">
+                                <ion-icon name="phone-portrait-outline"></ion-icon> UPI
+                            </span>
+                        </label>
+                        <label class="payment__option">
+                            <input type="radio" name="payment" value="card">
+                            <span class="payment__label">
+                                <ion-icon name="card-outline"></ion-icon> Credit / Debit Card
+                            </span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="checkout__summary" id="checkout-summary">
+                    <!-- Summary injected by JS -->
+                </div>
+
+                <button type="submit" class="button checkout__btn" id="place-order-btn">
+                    <ion-icon name="bag-check-outline"></ion-icon> Place Order
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Order Confirmation Modal -->
+    <div class="modal" id="order-success-modal">
+        <div class="modal__content order-success__content">
+            <div class="order-success__animation">
+                <ion-icon name="checkmark-circle" class="order-success__icon"></ion-icon>
+            </div>
+            <h2 class="order-success__title">Order Placed!</h2>
+            <p class="order-success__text">Your order has been placed successfully.</p>
+            <div class="order-success__details" id="order-success-details">
+                <!-- Injected by JS -->
+            </div>
+            <div class="order-success__tracker">
+                <div class="tracker__step active">
+                    <div class="tracker__dot"></div>
+                    <span>Confirmed</span>
+                </div>
+                <div class="tracker__line"></div>
+                <div class="tracker__step">
+                    <div class="tracker__dot"></div>
+                    <span>Preparing</span>
+                </div>
+                <div class="tracker__line"></div>
+                <div class="tracker__step">
+                    <div class="tracker__dot"></div>
+                    <span>On the Way</span>
+                </div>
+                <div class="tracker__line"></div>
+                <div class="tracker__step">
+                    <div class="tracker__dot"></div>
+                    <span>Delivered</span>
+                </div>
+            </div>
+            <button class="button" id="order-success-close-btn">Continue Ordering</button>
+        </div>
+    </div>
+
+    <!-- Overlay for sidebars -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <a href="#" class="footer__logo">Crave<span>.</span></a>
+                    <p class="footer__desc">Delivering happiness one meal at a time. Fresh food, fast delivery, and an
+                        experience you'll love.</p>
+                    <div class="footer__socials">
+                        <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-youtube"></ion-icon></a>
+                    </div>
+                </div>
+                <div class="footer__col">
+                    <h3 class="footer__title">Quick Links</h3>
+                    <ul class="footer__links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h3 class="footer__title">Categories</h3>
+                    <ul class="footer__links">
+                        <li><a href="#">Burgers</a></li>
+                        <li><a href="#">Pizza</a></li>
+                        <li><a href="#">Indian</a></li>
+                        <li><a href="#">Chinese</a></li>
+                        <li><a href="#">Desserts</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h3 class="footer__title">Contact Us</h3>
+                    <ul class="footer__links">
+                        <li><ion-icon name="location-outline"></ion-icon> 123 Food St, Mumbai</li>
+                        <li><ion-icon name="call-outline"></ion-icon> +91 98765 43210</li>
+                        <li><ion-icon name="mail-outline"></ion-icon> hello@crave.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 Crave. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
